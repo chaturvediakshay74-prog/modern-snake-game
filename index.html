@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Snake</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-container">
+        <div class="grid-background"></div>
+        <div class="particles-bg"></div>
+    </div>
+
+    <!-- Start Menu -->
+    <div id="startMenu" class="modal active">
+        <div class="modal-content glass-effect">
+            <div class="modal-header">
+                <h1 class="neon-text">CYBERPUNK SNAKE</h1>
+                <div class="subtitle">MAXIMUM VELOCITY</div>
+            </div>
+            <div class="modal-body">
+                <p class="info-text">Navigate the neon-soaked digital realm</p>
+                <p class="info-text">Consume pixels to grow stronger</p>
+                <p class="info-text">Avoid the borders and yourself</p>
+            </div>
+            <div class="modal-footer">
+                <button id="startBtn" class="btn btn-primary neon-glow">START GAME</button>
+                <button id="soundToggle" class="btn btn-secondary">🔊 SOUND ON</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Over Modal -->
+    <div id="gameOverModal" class="modal">
+        <div class="modal-content glass-effect">
+            <div class="modal-header">
+                <h1 class="neon-text">GAME OVER</h1>
+            </div>
+            <div class="modal-body">
+                <div class="score-display">
+                    <div class="score-item">
+                        <span class="score-label">FINAL SCORE</span>
+                        <span id="finalScore" class="score-value">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">HIGH SCORE</span>
+                        <span id="highScoreDisplay" class="score-value hot">0</span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="restartBtn" class="btn btn-primary neon-glow">RESTART</button>
+                <button id="menuBtn" class="btn btn-secondary">MAIN MENU</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Container -->
+    <div id="gameContainer" class="game-container">
+        <!-- HUD -->
+        <div class="hud glass-effect">
+            <div class="hud-item">
+                <span class="hud-label">SCORE</span>
+                <span id="score" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">LEVEL</span>
+                <span id="level" class="hud-value">1</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">HIGH SCORE</span>
+                <span id="highScore" class="hud-value">0</span>
+            </div>
+            <div class="hud-item">
+                <span class="hud-label">SPEED</span>
+                <span id="speed" class="hud-value">1x</span>
+            </div>
+        </div>
+
+        <!-- Game Canvas -->
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <!-- Controls Info -->
+        <div class="controls-info glass-effect">
+            <div class="control-item">↑ ↓ ← → or WASD</div>
+            <div class="control-item">SPACEBAR to Pause</div>
+        </div>
+
+        <!-- Pause Overlay -->
+        <div id="pauseOverlay" class="pause-overlay">
+            <div class="pause-text neon-text">PAUSED</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
